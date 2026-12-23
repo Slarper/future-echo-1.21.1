@@ -1,0 +1,16 @@
+{
+  "futureecho.name": "Future Echo",
+  "futureecho.ghost_label.primary": "POSSIBLE FUTURE",
+  "futureecho.ghost_label.preview": "3s PREVIEW",
+  "futureecho.command.on": "Future Echo ON",
+  "futureecho.command.off": "Future Echo OFF",
+  "futureecho.command.state.on": "ON",
+  "futureecho.command.state.off": "OFF",
+  "futureecho.command.label.on": "Future Echo labels: ON",
+  "futureecho.command.label.off": "Future Echo labels: OFF",
+  "futureecho.command.status.state": "Future Echo: %s",
+  "futureecho.command.status.forecasts": "Cached forecasts: %s; max ghosts: %s",
+  "futureecho.command.status.note": "3s preview (approximate; can diverge).",
+  "futureecho.command.style.translucent": "Future Echo style: TRANSLUCENT",
+  "futureecho.command.style.wireframe": "Future Echo style: WIREFRAME"
+}
